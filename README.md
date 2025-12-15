@@ -2,7 +2,7 @@
 
 Kevin-plus est un assistant Windows tout-en-un développé en **PowerShell** avec une **interface graphique**. Il a pour objectif de centraliser les tâches courantes d’installation, de configuration et de maintenance des postes Windows, aussi bien clients que serveurs.
 
----
+<img width="801" height="825" alt="A propos" src="https://github.com/user-attachments/assets/47aefa82-3bcc-4409-891f-9b4e050b554b" />
 
 ## 🚀 Fonctionnalités
 
